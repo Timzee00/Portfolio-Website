@@ -369,3 +369,29 @@ footer p { color: #aab7c7; }
         grid-template-columns: 1fr;
     }
 }
+
+/* Small optional link to the new portfolio; the existing homepage remains the default. */
+.v2-experience-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border: 1px solid rgba(0,183,255,0.38);
+    border-radius: 999px;
+    color: #dce8f5;
+    background: rgba(7,11,18,0.55);
+    font-size: 0.82rem;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.v2-experience-link:hover, .v2-experience-link:focus-visible {
+    color: #00b7ff;
+    border-color: #00b7ff;
+    box-shadow: 0 0 12px rgba(0,183,255,0.14);
+}
+
+@media (max-width: 760px) {
+    .v2-experience-link { align-self: center; }
+}
